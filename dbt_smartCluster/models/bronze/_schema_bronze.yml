@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: postgres
+    database: postgres
+    schema: public
+    tables:
+      - name: clientes_desde
+      - name: contratacoes_ultimos_12_meses
+      - name: dados_clientes
+      - name: historico
+      - name: mrr
+      - name: nps_relacional
+      - name: nps_transacional_aquisicao
+      - name: nps_transacional_implantacao
+      - name: nps_transacional_onboarding
+      - name: nps_transacional_produto
+      - name: nps_transacional_suporte
+      - name: tickets

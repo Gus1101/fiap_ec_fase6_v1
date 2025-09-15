@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: bronze_clientes_desde
+    description: tabela de clientes desde
+    columns:
+      - name: cliente
+        data_tests:
+          - unique
+          - not_null
+
+  - name: bronze_contratacoes_ultimos_12_meses
+    description: tabela de contratações últimos 12 meses
+    columns:
+      - name: cd_cliente
+        data_tests:
+          - unique
+          - not_null
+
+  - name: bronze_dados_clientes
+    description: tabela de dados clientes
+    columns:
+      - name: cd_cliente
+        data_tests:
+          - unique
+          - not_null
+
+  - name: bronze_historico
+    description: tabela de histórico
+    columns:
+      - name: nr_proposta
+        data_tests:
+          - unique
+          - not_null
+
+  - name: bronze_mrr
+    description: tabela de mrr
+    columns:
+      - name: cliente
+        data_tests:
+          - unique
+          - not_null
+
+  - name: bronze_nps_relacional
+    description: tabela de nps relacional
+    columns:
+      - name: metadata_codcliente
+        data_tests:
+          - not_null
+
+  - name: bronze_nps_transacional_aquisicao
+    description: tabela de nps transacional aquisição
+    columns:
+      - name: cod_cliente
+        data_tests:
+          - not_null
+
+  - name: bronze_nps_transacional_implantacao
+    description: tabela de nps transacional implantação
+    columns:
+      - name: cod_cliente
+        data_tests:
+          - not_null
+
+  - name: bronze_nps_transacional_onboarding
+    description: tabela de nps transacional onboarding
+    columns:
+      - name: cod_cliente
+        data_tests:
+          - not_null
+
+  - name: bronze_nps_transacional_produto
+    description: tabela de nps transacional produto
+    columns:
+      - name: cod_t
+        data_tests:
+          - not_null
+
+  - name: bronze_nps_transacional_suporte
+    description: tabela de nps transacional suporte
+    columns:
+      - name: cliente
+        data_tests:
+          - not_null
+
+  - name: bronze_tickets
+    description: tabela de tickets
+    columns:
+      - name: codigo_organizacao
+        data_tests:
+          - not_null

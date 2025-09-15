@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: gold_mmr_contratacoes_12m
+    description: tabela agregação mmr + contratacoes_12m
+    columns:
+      - name: cd_cliente
+        data_tests:
+          - unique
+          - not_null

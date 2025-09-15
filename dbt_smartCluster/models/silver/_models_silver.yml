@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: silver_dadosclientes_desde_mmr
+    description: tabela junção dados_clientes + clientes_desde + mmr 
+    columns:
+      - name: cd_cliente
+        data_tests:
+          - unique
+          - not_null
+
+  - name: silver_dadosclientes_historico_mmr
+    description: tabela junção dados_clientes + historico + mmr
+    columns:
+      - name: cd_cliente
+        data_tests:
+          - unique
+          - not_null
+
+  - name: silver_dadosclientes_mmr_contrat_nps
+    description: tabela junção dados_clientes + mmr + contratos_ultimos_12_meses + nps no geral
+    columns:
+      - name: cd_cliente
+        data_tests:
+          - unique
+          - not_null
